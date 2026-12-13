@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use clinical-ipd, please cite the software and the Guyot et al. (2012) method."
+title: "clinical-ipd: Individual Patient Data Reconstruction from Digitized Kaplan-Meier Curves"
+version: 1.0.0
+date-released: 2026-12-13
+type: software
+license: MIT
+repository-code: "https://github.com/871922384/clinical-ipd-reconstruction-cli"
+url: "https://github.com/871922384/clinical-ipd-reconstruction-cli"
+keywords:
+  - survival analysis
+  - Kaplan-Meier
+  - individual patient data
+  - IPD reconstruction
+  - meta-analysis
+  - oncology
+authors:
+  - name: "clinical-ipd contributors"
+references:
+  - type: article
+    title: "Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves"
+    authors:
+      - family-names: Guyot
+        given-names: Patricia
+      - family-names: Ades
+        given-names: A. E.
+      - family-names: Ouwens
+        given-names: M. J. N. M.
+      - family-names: Welton
+        given-names: N. J.
+    journal: "BMC Medical Research Methodology"
+    volume: 12
+    issue: 1
+    start: 9
+    year: 2012
+    doi: "10.1186/1471-2288-12-9"

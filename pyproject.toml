@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-ipd"
+version = "1.0.0"
+description = "Guyot individual patient data reconstruction from digitized Kaplan-Meier curves, with Cox, log-rank and RMST validation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "clinical-ipd contributors" }]
+keywords = ["survival-analysis", "kaplan-meier", "ipd", "meta-analysis", "guyot", "oncology"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "build>=1.2", "twine>=5.1"]
+
+[project.urls]
+Homepage = "https://github.com/871922384/clinical-ipd-reconstruction-cli"
+Repository = "https://github.com/871922384/clinical-ipd-reconstruction-cli"
+Issues = "https://github.com/871922384/clinical-ipd-reconstruction-cli/issues"
+
+[project.scripts]
+clinical-ipd = "clinical_ipd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clinical_ipd = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
